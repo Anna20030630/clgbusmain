@@ -1,0 +1,30 @@
+
+:root{
+  --header-bg: linear-gradient(90deg, #09c6f9, #045de9);
+  --accent: #00c2ff;
+  --brand: #276EF1;
+  --bg: #f6fbff;
+  --card: #ffffff;
+  --muted: #6b7a90;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(16,40,80,0.06);
+}
+
+*{box-sizing:border-box}
+body{margin:0; font-family: Inter, Roboto, Arial; background:var(--bg); color:#07213a; -webkit-font-smoothing:antialiased;}
+.header { background: var(--header-bg); padding:20px 28px; color:white; display:flex; align-items:center; justify-content:space-between; box-shadow: var(--shadow); }
+.sidebar { width:260px; background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(243,248,255,0.9)); padding:20px; height:100vh; box-shadow: var(--shadow); border-radius:0 14px 14px 0; }
+.container { display:flex; }
+.content { flex:1; padding:24px; }
+.card { background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow); margin-bottom:16px; }
+.logo {width:42px; border-radius:8px;}
+
+/* Buttons */
+.MuiButton-contained { background: linear-gradient(90deg, #09c6f9, #045de9) !important; color:#fff !important; font-weight:700; border-radius:10px; }
+.MuiButton-outlined { border-color: #045de9 !important; color:#045de9 !important; border-radius:10px; }
+
+/* Inputs & cards */
+.MuiPaper-root{ background:transparent; box-shadow:none; padding:0 }
+.MuiCard-root{ border-radius:12px; box-shadow:var(--shadow) }
+
+.small-muted { color:var(--muted); font-size:0.9rem; }

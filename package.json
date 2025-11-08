@@ -1,0 +1,31 @@
+{
+  "name": "watch-my-bus-complete",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.0",
+    "@mui/material": "^5.14.7",
+    "@mui/x-date-pickers": "^6.8.0",
+    "@react-google-maps/api": "^2.20.2",
+    "dayjs": "^1.11.9",
+    "firebase": "^11.10.0",
+    "framer-motion": "^10.16.4",
+    "notistack": "^2.0.8",
+    "react": "^18.2.0",
+    "react-datepicker": "^8.7.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.1",
+    "react-toastify": "^11.0.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.4.9"
+  }
+}
